@@ -1,8 +1,8 @@
-# 🚆 Train Survival Prediction using Machine Learning
+# 🚆 Train Survival Prediction of survival
 
 ## 📌 Project Overview
 
-This project develops a **Machine Learning model** to predict whether a passenger survived based on demographic and travel-related features. The dataset is cleaned, preprocessed, analyzed, and used to train classification models that estimate passenger survival.
+This project develops a **python pandas ** to predict whether a passenger survived based on demographic and travel-related features. The dataset is cleaned, preprocessed, analyzed, and used to train classification models that estimate passenger survival.
 
 The project demonstrates a complete machine learning workflow, from data preprocessing to model evaluation.
 
@@ -15,9 +15,7 @@ The project demonstrates a complete machine learning workflow, from data preproc
 * Perform exploratory data analysis (EDA).
 * Encode categorical variables.
 * Scale numerical features where required.
-* Split the dataset into training and testing sets.
-* Train and compare machine learning classification models.
-* Evaluate model performance using standard metrics.
+
 * Predict passenger survival.
 
 ---
@@ -28,7 +26,7 @@ The project demonstrates a complete machine learning workflow, from data preproc
 * Pandas
 * NumPy
 * Matplotlib
-* Scikit-learn
+
 
 ---
 
@@ -41,7 +39,7 @@ Train-Survival-Prediction/
 ├── test.csv                  # Test dataset (optional)
 ├── train_survival.ipynb      # Jupyter Notebook
 ├── README.md                 # Project documentation
-└── requirements.txt          # Required Python libraries
+         
 ```
 
 ---
@@ -98,14 +96,6 @@ The notebook includes visualizations such as:
 
 ---
 
-## 🤖 Machine Learning Models
-
-Examples of models used include:
-
-* Logistic Regression
-* Decision Tree Classifier
-* Random Forest Classifier
-* K-Nearest Neighbors (optional)
 
 ---
 
@@ -188,6 +178,7 @@ This project demonstrates how to:
 **Aditya**
 
 ---
+https://roadmap.sh/projects/titanic-eda-python
 
 ## 📄 License
 
